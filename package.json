@@ -5,7 +5,8 @@
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "node --watch server.js"
+    "dev": "node --watch server.js",
+    "check": "node --check server.js && node --check youtube.js && node --check tiktok.js && node --check instagram.js && node --check storytelling.js && node --check n8n.js"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^0.24.0",

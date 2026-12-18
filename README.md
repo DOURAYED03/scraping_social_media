@@ -7,7 +7,7 @@ An Express.js API that scrapes competitor videos from YouTube, TikTok, and Insta
 ### 1. Install dependencies
 
 ```bash
-npm install
+npm ci
 ```
 
 ### 2. Configure environment
@@ -31,7 +31,13 @@ RAPIDAPI_KEY=your_key_here   # needed for TikTok + Instagram
 - RapidAPI (Instagram): https://rapidapi.com/api/instagram-scraper-api2
 - n8n: Create a Webhook node in your workflow and copy the URL
 
-### 3. Start the server
+### 3. Check and start the server
+
+```bash
+npm run check
+```
+
+### 4. Start the server
 
 ```bash
 node server.js
